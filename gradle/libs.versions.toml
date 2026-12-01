@@ -33,4 +33,4 @@ milton-api = { module = "io.milton:milton-api", version = "4.2.0.2712" }
 slf4j-nop = { module = "org.slf4j:slf4j-nop", version = "2.0.20" }
 
 [plugins]
-github-spotbugs = "com.github.spotbugs:6.5.13"
+github-spotbugs = "com.github.spotbugs:6.5.15"
